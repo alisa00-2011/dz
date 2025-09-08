@@ -1,0 +1,26 @@
+.button {
+    color:rgba(255, 255, 255, 1);
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+    letter-spacing: 0%;
+    text-align: left;
+    padding: 16px 32px;
+
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: flex-start;
+}
+
+.accent {
+    border-radius: 12px;
+    border: 2px solid rgba(123, 110, 246, 1);
+    background: rgba(123, 110, 246, 1);
+}
+
+.accent:hover {
+    border: 2px solid rgb(81, 65, 225);
+    border-radius: 12px;
+    background: rgb(81, 65, 225);
+}
